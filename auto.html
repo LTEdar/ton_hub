@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TonHub — тонування автомобілів у Кременчуці. Калькулятор, послуги та запис." />
+  <title>TonHub — тонування автомобілів</title>
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/header.css" />
+  <link rel="stylesheet" href="./css/auto.css" />
+  <link rel="stylesheet" href="./css/calculators.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="./index.html">TonHub</a>
+    <nav class="nav" id="nav"><a href="#services">Послуги</a><a href="#calculator">Калькулятор</a><a href="#contacts">Контакти</a><a href="./home.html">Вікна будинків</a></nav>
+    <a class="header-btn" href="https://t.me/ton_hub_auto" target="_blank">Записатися</a>
+    <button class="burger" id="burger">☰</button>
+  </header>
+  <main class="hero auto-hero">
+    <div class="hero-text reveal"><p class="eyebrow">Тонування автомобілів</p><h1>Стиль, комфорт і <span>чистий результат</span></h1><p class="lead">Професійне тонування авто у Кременчуці: передні скла, лобове, півсфера або повне тонування. Два формати роботи: економніше одним майстром або швидше двома.</p><div class="actions"><a class="btn" href="#calculator">Розрахувати</a><a class="btn btn-outline" href="./index.html">Змінити напрямок</a></div></div>
+    <div class="hero-visual reveal"><img src="./assets/img/tonhub-logo.png" alt="TonHub Auto" /></div>
+  </main>
+  <section id="services" class="section reveal"><p class="eyebrow">Послуги</p><h2>Що можемо <span>затонувати</span></h2><div class="grid four"><article class="card"><h3>Передні 2 скла</h3><p>Комфорт і акуратний вигляд без зайвого затемнення.</p></article><article class="card"><h3>Лобове скло</h3><p>Підготовка скла, рівна поклейка, чистий результат.</p></article><article class="card"><h3>Півсфера</h3><p>Задня частина авто для приватності та захисту від сонця.</p></article><article class="card"><h3>В коло</h3><p>Повний комплекс тонування автомобіля.</p></article></div></section>
+  <section id="calculator" class="section reveal"><p class="eyebrow">Калькулятор авто</p><h2>Орієнтовний <span>розрахунок</span></h2><div class="calc-box"><label>Тип роботи<select id="autoService"><option value="front">Передні 2 скла</option><option value="rear">Півсфера</option><option value="windshield">Лобове скло</option><option value="full">В коло</option></select></label><label>Формат роботи<select id="autoMasters"><option value="one">1 майстер — дешевше</option><option value="two">2 майстри — швидше</option></select></label><div class="calc-result"><span>Орієнтовна вартість</span><b id="autoPrice">2000 грн</b><small id="autoTime">Час: 2–3 години</small></div></div></section>
+  <section class="section reveal"><p class="eyebrow">Галерея</p><h2>Приклади <span>робіт</span></h2><div class="gallery"><div>Auto work</div><div>Before / After</div><div>Premium tint</div></div></section>
+  <section id="contacts" class="cta reveal"><h2>Записатися на тонування авто</h2><p>Напишіть нам — підкажемо ціну під ваше авто та вільний час.</p><div class="actions"><a class="btn" href="tel:+380950910944">+38 095 091 09 44</a><a class="btn btn-outline" href="https://instagram.com/ton_hub_auto" target="_blank">Instagram</a></div></section>
+  <footer class="footer">© 2026 TonHub · Кременчук · @ton_hub_auto</footer>
+  <script src="./js/main.js"></script><script src="./js/autoCalculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+.choice-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 7%;background:radial-gradient(circle at 50% 0,rgba(57,255,85,.25),transparent 34%),linear-gradient(180deg,#000,#071007)}
+
+.choice-hero{text-align:center;max-width:1150px}
+
+.brand-top{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+  border:none;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  margin-bottom:30px;
+}
+
+.brand-top img{
+  width:220px;
+  height:auto;
+  border-radius:0;
+  object-fit:contain;
+  display:block;
+}
+
+.brand-top div,
+.brand-top b,
+.brand-top span{
+  display:none!important;
+}
+
+.choice-hero h1{font-size:clamp(46px,7vw,92px);text-transform:uppercase;line-height:.95;margin-bottom:22px}
+
+.choice-hero .lead{max-width:760px;margin:0 auto 34px}
+
+.choice-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:32px}
+
+.choice-card{text-align:left;padding:34px;border-radius:30px;background:rgba(255,255,255,.055);border:1px solid var(--line);transition:.25s;min-height:290px;display:flex;flex-direction:column}
+
+.choice-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:rgba(57,255,85,.6)}
+
+.choice-icon{font-size:46px;margin-bottom:18px}
+
+.choice-card h2{font-size:32px;margin-bottom:14px}
+
+.choice-card p{color:var(--muted);line-height:1.55}
+
+.choice-card span{margin-top:auto;font-weight:900}
+
+.quick-contacts{margin-top:30px;color:var(--muted)}
+
+.simple-brand{
+  background:transparent!important;
+  border:none!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+
+.simple-brand img{
+  width:220px!important;
+  height:auto!important;
+  border-radius:0!important;
+  object-fit:contain!important;
+}
+
+.simple-brand div,
+.simple-brand b,
+.simple-brand span{
+  display:none!important;
+}

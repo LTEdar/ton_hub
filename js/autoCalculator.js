@@ -1,1 +1,46 @@
-const autoData={front:{one:{price:2000,time:'2–3 години'},two:{price:2300,time:'1–1.5 години'}},rear:{one:{price:3000,time:'3–4 години'},two:{price:3500,time:'2–2.5 години'}},windshield:{one:{price:2700,time:'2–3 години'},two:{price:3200,time:'1.5–2 години'}},full:{one:{price:8000,time:'4–5 годин'},two:{price:9000,time:'2.5–3 години'}}};function updateAutoCalc(){const service=document.getElementById('autoService')?.value;const masters=document.getElementById('autoMasters')?.value;const price=document.getElementById('autoPrice');const time=document.getElementById('autoTime');if(!service||!masters||!price||!time)return;const data=autoData[service][masters];price.textContent=data.price.toLocaleString('uk-UA')+' грн';time.textContent='Час: '+data.time}document.addEventListener('DOMContentLoaded',()=>{['autoService','autoMasters'].forEach(id=>document.getElementById(id)?.addEventListener('change',updateAutoCalc));updateAutoCalc();});
+const autoData = {
+  frontTint: { title: 'Передні 2 скла', price: 1500 },
+  rearTint: { title: 'Задні 2 скла', price: 1500 },
+  backTint: { title: 'Скло багажника', price: 1000 },
+  semiTint: { title: 'Півсфера', price: 2500 },
+  windshieldTint: { title: 'Лобове скло', price: 1300 },
+  removeFront: { title: 'Розтонування передніх 2 скла', price: 300 },
+  removeRear: { title: 'Розтонування задніх 2 скла', price: 300 },
+  removeWindshield: { title: 'Розтонування лобового скла', price: 200 },
+  removeBack: { title: 'Розтонування скла багажника', price: 200 },
+  rain: { title: 'Антидощ', price: 500 },
+  waterStone: { title: 'Видалення водного каменю', price: 500 },
+  plaque: { title: 'Видалення нальоту', price: 800 }
+};
+
+function updateAutoCalc() {
+  const checked = [...document.querySelectorAll('.auto-option:checked')];
+  const price = document.getElementById('autoPrice');
+  const selected = document.getElementById('autoSelected');
+
+  if (!price || !selected) return;
+
+  const total = checked.reduce((sum, item) => {
+    const data = autoData[item.value];
+    return sum + (data ? data.price : 0);
+  }, 0);
+
+  price.textContent = total.toLocaleString('uk-UA') + ' грн';
+
+  if (!checked.length) {
+    selected.textContent = 'Оберіть потрібні послуги галочками';
+    return;
+  }
+
+  selected.textContent = checked
+    .map(item => autoData[item.value]?.title)
+    .filter(Boolean)
+    .join(' + ');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.auto-option').forEach(item => {
+    item.addEventListener('change', updateAutoCalc);
+  });
+  updateAutoCalc();
+});
